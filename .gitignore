@@ -1,0 +1,22 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.idea/
+.vscode/
+*.swp
+*~
+
+# rumdl
+.rumdl_cache/
+
+# Nix
+result
+result-*
+
+# git-hooks.nix
+.pre-commit-config.yaml
+
+# direnv
+.direnv/
