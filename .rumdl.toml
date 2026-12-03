@@ -1,3 +1,12 @@
 [MD013]
 line-length = 80
 reflow = true
+code-blocks = false
+
+[MD024]
+# Explicit default. Allow duplicate headings in the same sections
+siblings-only = true
+
+[MD060]
+enabled = true
+style = "aligned"
